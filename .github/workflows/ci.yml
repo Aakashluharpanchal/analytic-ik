@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install build tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y cmake g++ python3-dev pybind11-dev \
+            python3-numpy python3-pytest
+      - name: Build
+        run: |
+          cmake -S . -B build -DCMAKE_BUILD_TYPE=Release \
+            -DPython3_EXECUTABLE=/usr/bin/python3
+          cmake --build build -j 2
+      - name: Test
+        run: /usr/bin/python3 -m pytest -v
+      - name: Benchmark
+        run: PYTHONPATH=. /usr/bin/python3 examples/benchmark.py

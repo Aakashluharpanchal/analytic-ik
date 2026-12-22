@@ -1,0 +1,17 @@
+analytic-ik
+Copyright 2026 Aakash Luharpanchal
+
+Licensed under the Apache License, Version 2.0 (LICENSE), except:
+
+vendor/ur_kinematics/src/ur_kin.cpp and
+vendor/ur_kinematics/include/ur_kinematics/ur_kin.h
+  From ROS-Industrial's universal_robot (ur_kinematics), by Kelsey Hawkins,
+  Georgia Institute of Technology, 2013. BSD 3-Clause licence, as stated in
+  the files' headers. Changed: the DH parameters are set at run time.
+
+vendor/ur_kinematics/include/ur_kinematics/ikfast.h
+  OpenRAVE's IKFast interface header, Apache License 2.0, unchanged.
+
+tests/ur5_kinematics.urdf
+  The UR5's joint origins as ROS-Industrial's ur_description (BSD 3-Clause)
+  gives them.

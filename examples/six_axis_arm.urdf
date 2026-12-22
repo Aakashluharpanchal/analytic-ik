@@ -1,0 +1,47 @@
+<?xml version="1.0"?>
+<!-- A made-up six-axis arm with a spherical wrist (no maker's model):
+     kinematics only, link lengths in metres, limits in radians. -->
+<robot name="six_axis_arm">
+  <link name="base_link"/>
+  <link name="link_1"/>
+  <link name="link_2"/>
+  <link name="link_3"/>
+  <link name="link_4"/>
+  <link name="link_5"/>
+  <link name="link_6"/>
+  <link name="tool0"/>
+  <joint name="joint_1" type="revolute">
+    <parent link="base_link"/><child link="link_1"/>
+    <origin xyz="0 0 0.45" rpy="0 0 0"/><axis xyz="0 0 1"/>
+    <limit lower="-2.97" upper="2.97" effort="0" velocity="3.0"/>
+  </joint>
+  <joint name="joint_2" type="revolute">
+    <parent link="link_1"/><child link="link_2"/>
+    <origin xyz="0.15 0 0" rpy="0 0 0"/><axis xyz="0 1 0"/>
+    <limit lower="-1.75" upper="2.70" effort="0" velocity="3.0"/>
+  </joint>
+  <joint name="joint_3" type="revolute">
+    <parent link="link_2"/><child link="link_3"/>
+    <origin xyz="0 0 0.60" rpy="0 0 0"/><axis xyz="0 -1 0"/>
+    <limit lower="-2.50" upper="2.50" effort="0" velocity="3.0"/>
+  </joint>
+  <joint name="joint_4" type="revolute">
+    <parent link="link_3"/><child link="link_4"/>
+    <origin xyz="0 0 0.12" rpy="0 0 0"/><axis xyz="1 0 0"/>
+    <limit lower="-3.30" upper="3.30" effort="0" velocity="5.0"/>
+  </joint>
+  <joint name="joint_5" type="revolute">
+    <parent link="link_4"/><child link="link_5"/>
+    <origin xyz="0.55 0 0" rpy="0 0 0"/><axis xyz="0 1 0"/>
+    <limit lower="-2.20" upper="2.20" effort="0" velocity="5.0"/>
+  </joint>
+  <joint name="joint_6" type="revolute">
+    <parent link="link_5"/><child link="link_6"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/><axis xyz="1 0 0"/>
+    <limit lower="-6.28" upper="6.28" effort="0" velocity="7.0"/>
+  </joint>
+  <joint name="flange" type="fixed">
+    <parent link="link_6"/><child link="tool0"/>
+    <origin xyz="0.08 0 0" rpy="0 1.5707963267948966 0"/>
+  </joint>
+</robot>
