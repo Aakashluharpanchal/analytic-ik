@@ -1,7 +1,7 @@
 # analytic-ik
 
 [![CI](https://github.com/Aakashluharpanchal/analytic-ik/actions/workflows/ci.yml/badge.svg)](https://github.com/Aakashluharpanchal/analytic-ik/actions/workflows/ci.yml)
-[![Licence: Apache-2.0](https://img.shields.io/badge/licence-Apache--2.0-blue.svg)](LICENSE)
+[![Licence: Apache-2.0](https://img.shields.io/badge/licence-Apache--2.0-0275fa.svg)](LICENSE)
 
 Closed-form inverse kinematics for six-axis robot arms, in C++ with Python
 bindings. You give a target pose and get back every joint solution, up to
@@ -121,3 +121,7 @@ This repository is the solver on its own, without ROS.
 My code is under Apache-2.0 ([LICENSE](LICENSE)). The vendored
 `ur_kinematics` files keep their BSD 3-Clause licence. See
 [NOTICE](NOTICE).
+
+---
+
+<sub><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aakashluharpanchal/Aakashluharpanchal/main/brand/mark-dark.png"><img src="https://raw.githubusercontent.com/Aakashluharpanchal/Aakashluharpanchal/main/brand/mark-light.png" width="14" alt=""></picture> <b>Aakash Luharpanchal</b> · robotics engineer · maker of <a href="https://github.com/Aakashluharpanchal/robot-process-studio">Robot Process Studio</a> · <a href="https://aakashluharpanchal.github.io">aakashluharpanchal.github.io</a></sub>
